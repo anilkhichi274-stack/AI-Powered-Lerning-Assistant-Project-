@@ -1,0 +1,100 @@
+:root {
+    --bg-dark: #0f111a;
+    --card-bg: #1a1d2b;
+    --primary-neon: #00f2fe; 
+    --secondary-neon: #7000ff; 
+    --text-main: #ffffff;
+    --text-dim: #a0a7b1;
+    --border-glow: rgba(0, 242, 254, 0.2);
+    --gradient: linear-gradient(135deg, #00f2fe 0%, #7000ff 100%);
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.quiz-generator-header {
+    background: rgba(26, 29, 43, 0.8);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border-glow);
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.quiz-generator-logo-text {
+    font-weight: 800;
+    font-size: 1.5rem;
+    background: var(--gradient);
+    -webkit-text-fill-color: transparent;
+}
+
+.creation-card, .recent-quizzes, .question-container, .quiz-results-section, .loading-section {
+    background: var(--card-bg);
+    border: 1px solid var(--border-glow);
+    border-radius: 24px;
+    padding: 2rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    margin-bottom: 2rem;
+}
+
+input[type="text"], select, textarea {
+    background: rgba(255, 255, 255, 0.05) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-radius: 12px !important;
+    color: white !important;
+    padding: 12px 15px !important;
+    transition: all 0.3s ease;
+}
+
+input[type="text"]:focus, select:focus {
+    border-color: var(--primary-neon) !important;
+    box-shadow: 0 0 15px var(--border-glow);
+    outline: none;
+}
+
+.example-tag {
+    background: rgba(0, 242, 254, 0.1);
+    border: 1px solid var(--primary-neon);
+    color: var(--primary-neon);
+    padding: 5px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.example-tag:hover {
+    background: var(--primary-neon);
+    color: var(--bg-dark);
+}
+
+.btn-primary.generate-btn {
+    background: var(--gradient) !important;
+    border: none !important;
+    color: white !important;
+    font-weight: 700 !important;
+    padding: 15px 40px !important;
+    border-radius: 50px !important;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-primary.generate-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 242, 254, 0.4);
+}
+
+.btn-outline {
+    border: 1px solid var(--primary-neon) !important;
+    color: var(--primary-neon) !important;
+    background: transparent !important;
+    border-radius: 50px !important;
+    padding: 12px 30px !important;
+}
